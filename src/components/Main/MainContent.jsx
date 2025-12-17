@@ -2,7 +2,8 @@ import { Code, Compass, Images, Lightbulb, MessageSquare, Mic, SendHorizontal } 
 import React, { useContext } from 'react'
 import { Context } from '../../context/context'
 import { marked } from 'marked';
-
+import userImg from '../../assets/images/alex-suprun-1JGHAAdbL_Y-unsplash.jpg'
+import geminiImg from '../../assets/images/Google-gemini-icon.svg'
 const MainContent = () => {
 
     const { onSent, recentPrompt, showResult, loading, resultData, setInput, input } = useContext(Context)
@@ -15,7 +16,7 @@ const MainContent = () => {
             <div className='flex items-center justify-between p-5 text-xl text-[#585858]'>
                 <p>Gemini</p>
                 <div className='w-10 h-10 object-cover rounded-full'>
-                    <img src="/src/assets/images/alex-suprun-1JGHAAdbL_Y-unsplash.jpg" className='rounded-full' alt="" />
+                    <img src={userImg} className='rounded-full' alt="" />
                 </div>
             </div>
 
@@ -58,13 +59,13 @@ const MainContent = () => {
                     : <div className='py-0 px-[5%] max-h-[70vh] overflow-y-scroll no-scrollbar'>
                         {/* result title */}
                         <div className='flex items-center gap-5 flex-row-reverse my-[40px]'>
-                            <img src="/src/assets/images/alex-suprun-1JGHAAdbL_Y-unsplash.jpg" className='w-10 h-10 object-cover rounded-full' alt="" />
+                            <img src={userImg} className='w-10 h-10 object-cover rounded-full' alt="" />
                             <p>{recentPrompt}</p>
                         </div>
                         {/* result data */}
                         <div className='flex items-start gap-5'>
                             <div className=''>
-                                <img src="/src/assets/images/Google-gemini-icon.svg" className='w-7 h-7 object-cover rounded-full' alt="" />
+                                <img src={geminiImg} className='w-7 h-7 object-cover rounded-full' alt="" />
                             </div>
 
                             {loading
