@@ -1,9 +1,6 @@
-Below is a **complete, professional `README.md`** you can directly copy-paste into your `gemini-clone` repository.
-It’s written assuming a **React + Vite + Gemini API** setup and is friendly for beginners and contributors.
 
----
 
-# 🤖 Gemini Clone – AI Chatbot Web App
+# Gemini Clone – AI Chatbot Web App
 
 ![React](https://img.shields.io/badge/React-18-blue)
 ![Vite](https://img.shields.io/badge/Vite-fast-yellow)
