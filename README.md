@@ -233,11 +233,3 @@ You are free to use, modify, and distribute this project.
 ---
 
 ### ⭐ If you like this project, don’t forget to star the repo!
-
-If you want, I can also:
-
-* Customize this README exactly to your **current code**
-* Add **badges**, **screenshots**, or **deployment steps**
-* Write a **resume-ready project description**
-
-Just tell me 👍
