@@ -13,7 +13,7 @@ const Sidebar = () => {
     }
 
     return (
-        <div className={`min-h-screen inline-flex flex-col justify-between bg-[#f0f4f9] py-6 px-3.5 transition-all duration-500 ease-in-out ${isOpen ? 'w-64' : 'w-20'}`}>
+        <div className={`max-[600px]:hidden min-h-screen inline-flex flex-col justify-between bg-[#f0f4f9] py-6 px-3.5 transition-all duration-500 ease-in-out ${isOpen ? 'w-64' : 'w-20'}`}>
 
             {/* Top Section */}
             <div>

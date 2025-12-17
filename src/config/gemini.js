@@ -5,7 +5,8 @@
 import { GoogleGenerativeAI } from "@google/generative-ai";
 
 // ⚠️ Replace with your NEW key (do not use the leaked one)
-const apiKey = "AIzaSyDGkB5MXOwBe8CuPGlW4S97nGMWC9l9ppY"; 
+const apiKey = import.meta.env.VITE_GEMINI_API_KEY; 
+
 
 const genAI = new GoogleGenerativeAI(apiKey);
 
